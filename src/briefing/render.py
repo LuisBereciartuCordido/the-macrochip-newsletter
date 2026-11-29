@@ -22,6 +22,23 @@ MESES_ES = {
     12: "diciembre",
 }
 
+DIAS_SEMANA_ES = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
+
+MESES_ES_ABREV = {
+    1: "ene",
+    2: "feb",
+    3: "mar",
+    4: "abr",
+    5: "may",
+    6: "jun",
+    7: "jul",
+    8: "ago",
+    9: "sep",
+    10: "oct",
+    11: "nov",
+    12: "dic",
+}
+
 AVISO_LEGAL = "Contenido informativo. No es asesoramiento financiero."
 
 INSTRUCCION_CONTEXTO_IA = (
@@ -111,6 +128,38 @@ def _formatear_variacion_coloreada(actual: float, anterior: float | None) -> str
     return f'<span style="color:{color}">{variacion_fmt}</span>'
 
 
+def _es_viernes(fecha_iso: str) -> bool:
+    return datetime.date.fromisoformat(fecha_iso).weekday() == 4
+
+
+def _formatear_fecha_corta_es(fecha_iso: str, *, mostrar_mes: bool, mostrar_anio: bool) -> str:
+    fecha = datetime.date.fromisoformat(fecha_iso)
+    partes = [DIAS_SEMANA_ES[fecha.weekday()], str(fecha.day)]
+    if mostrar_mes:
+        partes.append(MESES_ES_ABREV[fecha.month])
+    if mostrar_anio:
+        partes.append(str(fecha.year))
+    return " ".join(partes)
+
+
+def _formatear_fechas_comparadas(fecha_anterior: str, fecha_actual: str) -> str:
+    """"mar 17 -> mar 24", o "jue 30 oct -> vie 1 nov" si cruzan de mes/año.
+
+    El mes (y el año) solo se añaden cuando hace falta para distinguir las
+    dos fechas, pero a las dos a la vez, nunca solo a una — si no, "30 nov"
+    y "30 dic" se verían idénticas como "lun 30 -> lun 30" (CLAUDE.md,
+    incidente S48: una referencia desfasada que no se veía en la lista).
+    """
+    anterior = datetime.date.fromisoformat(fecha_anterior)
+    actual = datetime.date.fromisoformat(fecha_actual)
+    mostrar_anio = anterior.year != actual.year
+    mostrar_mes = mostrar_anio or anterior.month != actual.month
+    return (
+        f"{_formatear_fecha_corta_es(fecha_anterior, mostrar_mes=mostrar_mes, mostrar_anio=mostrar_anio)}"
+        f" → {_formatear_fecha_corta_es(fecha_actual, mostrar_mes=mostrar_mes, mostrar_anio=mostrar_anio)}"
+    )
+
+
 def _variaciones_dato(clave: str, dato: dict, semana_anterior: dict | None, mes_anterior: dict | None) -> str:
     """"semana: 2026-10-14 -> 2026-10-20: -8,95 %; mes: ..." o "" si no hay con qué comparar.
 
@@ -155,6 +204,13 @@ def renderizar_mercados(
     (comprobado, ver CLAUDE.md sección 11) — una lista no tiene cabecera
     que perder, así que el problema desaparece en vez de solo avisarse.
     También se lee mejor en móvil que una tabla de 3 columnas.
+
+    Si la fecha del dato actual o la de referencia no es el viernes de su
+    semana ISO, se añaden las dos fechas tras el porcentaje: la variación
+    semanal puede estar comparando días que no son viernes-a-viernes
+    (p.ej. FRED con el Brent o el S&P 500 desfasados — incidente S48,
+    CLAUDE.md sección 11) y eso debe verse, no solo saberse en el paquete
+    de contexto para IA.
     """
     filas = []
     for instrumento in mercados_cfg:
@@ -163,10 +219,17 @@ def renderizar_mercados(
         if dato is None:
             filas.append(f"- **{instrumento['nombre']}:** sin dato (—)")
             continue
-        anterior = (datos_semana_anterior or {}).get(id_, {}).get("valor")
+        anterior = (datos_semana_anterior or {}).get(id_)
+        anterior_valor = anterior.get("valor") if anterior else None
         valor_fmt = _formatear_valor(dato["valor"], instrumento["unidad"])
-        variacion_fmt = _formatear_variacion_coloreada(dato["valor"], anterior)
-        filas.append(f"- **{instrumento['nombre']}:** {valor_fmt} ({variacion_fmt})")
+        variacion_fmt = _formatear_variacion_coloreada(dato["valor"], anterior_valor)
+        sufijo_fechas = ""
+        if anterior and variacion_fmt != "—" and not (
+            _es_viernes(dato["fecha"]) and _es_viernes(anterior["fecha"])
+        ):
+            fechas = _formatear_fechas_comparadas(anterior["fecha"], dato["fecha"])
+            sufijo_fechas = f", {fechas}"
+        filas.append(f"- **{instrumento['nombre']}:** {valor_fmt} ({variacion_fmt}{sufijo_fechas})")
     lista = "\n".join(filas)
     return f"## Mercados esta semana\n\n{lista}\n"
 
