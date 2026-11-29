@@ -12,6 +12,6 @@ Principales cambios del verificador:
 - 2026-S48-energia_materias_primas-01: Causa reescrita como ataques a petroleros y a instalaciones saudíes.
 - 2026-S48-asia_china-01: Quitado el nivel concreto del 1,5 % y el tono de certeza.
 
-_2 cambio(s) más en log.json._
+_3 cambio(s) más en log.json._
 
 El detalle completo queda en `log.json`.

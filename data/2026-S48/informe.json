@@ -107,7 +107,7 @@
           "id": "2026-S48-eeuu-01",
           "hilo_id": "bolsa-eeuu-2026",
           "titulo": "Wall Street sube un 5,6 % en la semana",
-          "texto": "El S&P 500 cerró el viernes 27, en una sesión corta por Acción de Gracias, en 7.297,49 puntos: un 5,6 % más que el viernes anterior. El empujón llegó el lunes 23, con un +4,7 %, la mejor sesión desde abril de 2025, tras la vuelta de Jensen Huang a Nvidia. La lista de mercados muestra solo un +1,7 % porque compara con el cierre del jueves 19, el último dato oficial de la semana pasada.",
+          "texto": "El S&P 500 cerró el viernes 27, en una sesión corta por Acción de Gracias, en 7.297,49 puntos: un 5,6 % más que el viernes anterior. El empujón llegó el lunes 23, con un +4,7 %, la mejor sesión desde abril de 2025, tras la vuelta de Jensen Huang a Nvidia.",
           "por_que_importa": "Muchos fondos indexados y planes de pensiones tienen un peso grande en la bolsa de EE. UU.",
           "confianza": "confirmado",
           "relevancia_espana_ue": "media",
@@ -727,6 +727,11 @@
       "noticia_id": "2026-S48-geopolitica_riesgos-01",
       "cambio": "Corregida la fecha del barco inutilizado (día 26) y quién culpa a Irán (Kuwait); quitada la frase 'Ormuz seguirá cerrado hasta que se acepten sus condiciones'; la fuente de CNBC se sustituye por Al Jazeera.",
       "motivo": "El artículo de CNBC no recogía ni el barco ni esa declaración; Al Jazeera lo sitúa el jueves."
+    },
+    {
+      "noticia_id": "2026-S48-eeuu-01",
+      "cambio": "Quitada la frase que explicaba el +1,7 % de la lista de mercados; la lista pasa a comparar con el cierre real del viernes 20 (6.910,39, Yahoo Finance ^GSPC).",
+      "motivo": "Corrección puntual pedida en la revisión humana: la referencia de S47 era el cierre del jueves 19 (FRED aún no tenía el del viernes)."
     }
   ]
 }
