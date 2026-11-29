@@ -1,0 +1,693 @@
+{
+  "semana": "2026-S48",
+  "periodo": {
+    "inicio": "2026-11-23",
+    "fin": "2026-11-29"
+  },
+  "titular": {
+    "texto": "Wall Street rebota un 5,6 % con la vuelta de Huang",
+    "noticia_id": "2026-S48-eeuu-01"
+  },
+  "lo_esencial": [
+    "Wall Street vivió su mejor semana desde abril de 2025: el S&P 500 subió un 5,6 % tras la vuelta de Jensen Huang a Nvidia.",
+    "España vota hoy en elecciones generales anticipadas; este informe se cerró antes de conocer los resultados.",
+    "El español Pablo Hernández de Cos, elegido para suceder a Lagarde al frente del BCE.",
+    "La inflación sube en EE. UU. y baja en España (4,1 %); la Fed y el BCE apuntan a subir tipos en diciembre.",
+    "EE. UU. propone nuevos aranceles a 14 socios, con un 15 % para la UE."
+  ],
+  "macro_global": [
+    {
+      "id": "2026-S48-macro-01",
+      "hilo_id": "bancos-centrales-tipos-2026",
+      "titulo": "La inflación de EE. UU. acelera y la Fed apunta a subir",
+      "texto": "El PCE (el índice de precios que más vigila la Fed, el banco central de EE. UU.) subió en octubre un 3,8 % interanual. Sin energía ni alimentos, un 3,3 %: el nivel más alto desde noviembre de 2023. Con ese dato, el mercado da casi por hecha una subida de un cuarto de punto en la reunión del 8 y 9 de diciembre. El tipo efectivo medio de octubre fue del 3,88 %.",
+      "por_que_importa": "Si la Fed sube tipos, el dólar y el crédito tienden a encarecerse en todo el mundo, también para quien invierte desde España.",
+      "confianza": "confirmado",
+      "relevancia_espana_ue": "media",
+      "fuentes": [
+        {
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+          "medio": "BEA",
+          "nivel": 1,
+          "fecha": "2026-11-25",
+          "idioma": "en"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+          "medio": "CNBC",
+          "nivel": 2,
+          "fecha": "2026-11-25",
+          "idioma": "en"
+        },
+        {
+          "url": "https://fred.stlouisfed.org/series/FEDFUNDS",
+          "medio": "FRED (Fed de St. Louis)",
+          "nivel": 1,
+          "fecha": "2026-10-01",
+          "idioma": "en",
+          "contexto_historico": true
+        }
+      ],
+      "cifras": [
+        {
+          "valor": "3.88",
+          "ref_datos": "fed_tipo"
+        },
+        {
+          "valor": "3,8",
+          "ref_datos": null
+        },
+        {
+          "valor": "3,3",
+          "ref_datos": null
+        }
+      ]
+    },
+    {
+      "id": "2026-S48-macro-02",
+      "hilo_id": "bancos-centrales-tipos-2026",
+      "titulo": "El BCE ya tenía apoyo para subir en octubre",
+      "texto": "Las actas de la reunión de octubre del BCE (el banco central de la zona euro), publicadas el día 26, muestran que muchos miembros ya habrían apoyado subir tipos entonces. Joachim Nagel, presidente del Bundesbank, dijo el 27 que la inflación podría seguir por encima del 3 % en 2027. El tipo de depósito sigue en el 2,5 % y el mercado espera subirlo al 2,75 % el 17 de diciembre. El euro cerró el viernes a 1,0957 dólares, algo por debajo de la semana anterior.",
+      "por_que_importa": "Una subida del BCE se nota en el euríbor y, por tanto, en las hipotecas variables españolas.",
+      "confianza": "una_fuente",
+      "relevancia_espana_ue": "alta",
+      "fuentes": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/ecb-may-raise-rates-further-131501896.html",
+          "medio": "Reuters (vía Yahoo Finance)",
+          "nivel": 2,
+          "fecha": "2026-11-27",
+          "idioma": "en"
+        },
+        {
+          "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV",
+          "medio": "BCE",
+          "nivel": 1,
+          "fecha": "2026-11-29",
+          "idioma": "en"
+        }
+      ],
+      "cifras": [
+        {
+          "valor": "2.5",
+          "ref_datos": "bce_tipo_deposito"
+        },
+        {
+          "valor": "1.0957",
+          "ref_datos": "eur_usd"
+        }
+      ]
+    }
+  ],
+  "modulos": {
+    "eeuu": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S48-eeuu-01",
+          "hilo_id": "bolsa-eeuu-2026",
+          "titulo": "Wall Street, en su mejor semana desde abril de 2025",
+          "texto": "El S&P 500 cerró el viernes 27, en una sesión corta por Acción de Gracias, en 7.297,49 puntos: un 5,6 % más que el viernes anterior. El empujón llegó el lunes 23, con un +4,7 % tras la vuelta de Jensen Huang a Nvidia. La lista de mercados muestra solo un +1,7 % porque compara con el cierre del jueves 19, el último dato oficial de la semana pasada.",
+          "por_que_importa": "Muchos fondos indexados y planes de pensiones tienen un peso grande en la bolsa de EE. UU.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.nbcnews.com/business/markets/stocks-rebound-ai-tech-selloff-nvidia-rcna610833",
+              "medio": "NBC News",
+              "nivel": 2,
+              "fecha": "2026-11-23",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "7297.49",
+              "ref_datos": "sp500"
+            },
+            {
+              "valor": "5,6",
+              "ref_datos": null
+            },
+            {
+              "valor": "4,7",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S48-eeuu-02",
+          "hilo_id": "pib-eeuu-2026",
+          "titulo": "La economía de EE. UU. creció más de lo que se creía",
+          "texto": "La segunda estimación sitúa el crecimiento del tercer trimestre en un 4,3 % anualizado (el ritmo trimestral proyectado a un año), frente al 3,4 % inicial, sobre todo por la inversión en software. Las peticiones de subsidio por desempleo bajaron a 189.000 en la semana del 21 de noviembre.",
+          "por_que_importa": "Una economía fuerte con inflación alta da a la Fed más motivos para subir tipos.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+              "medio": "BEA",
+              "nivel": 1,
+              "fecha": "2026-11-25",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-25",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.dol.gov/ui/data.pdf",
+              "medio": "Departamento de Trabajo de EE. UU.",
+              "nivel": 1,
+              "fecha": "2026-11-25",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "4,3",
+              "ref_datos": null
+            },
+            {
+              "valor": "189.000",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "europa": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S48-europa-01",
+          "hilo_id": "bce-presidencia-2026",
+          "titulo": "Hernández de Cos, elegido para presidir el BCE",
+          "texto": "Los líderes de la zona euro eligieron el jueves 26 al español Pablo Hernández de Cos, exgobernador del Banco de España, para suceder a Christine Lagarde, que se marcha el 7 de febrero. Ganó al neerlandés Klaas Knot. Aún faltan los informes del Parlamento Europeo y del BCE y el nombramiento formal.",
+          "por_que_importa": "Sería el primer español al frente del banco que fija el precio del dinero en la zona euro.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.euronews.com/2026/11/27/what-the-ecbs-new-leadership-could-mean-for-interest-rates",
+              "medio": "Euronews",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.eleconomista.es/economia/noticias/14031203/11/26/hernandez-de-cos-vence-a-knot-y-sera-presidente-del-bce.html",
+              "medio": "elEconomista",
+              "nivel": 2,
+              "fecha": "2026-11-26",
+              "idioma": "es"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "7",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S48-europa-02",
+          "hilo_id": "inflacion-eurozona-2026",
+          "titulo": "La inflación española baja al 4,1 % en noviembre",
+          "texto": "Según el dato adelantado del INE del día 27, el IPC subió un 4,1 % interanual en noviembre, ocho décimas menos que en octubre, sobre todo porque los carburantes bajaron de precio. La subyacente (sin energía ni alimentos frescos) cayó al 2,6 %. La eurozona estaba en el 4,0 % en octubre; su dato de noviembre sale el 1 de diciembre.",
+          "por_que_importa": "La inflación marca cuánto poder de compra pierden tu sueldo y tus ahorros.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.ine.es/dyngs/Prensa/adIPC1126.htm",
+              "medio": "INE",
+              "nivel": 1,
+              "fecha": "2026-11-27",
+              "idioma": "es"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "4,1",
+              "ref_datos": null
+            },
+            {
+              "valor": "2,6",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S48-europa-03",
+          "hilo_id": "espana-elecciones-2026",
+          "titulo": "España vota hoy en elecciones anticipadas",
+          "texto": "Este domingo 29 se celebran elecciones generales anticipadas. Los sondeos difieren mucho entre sí, así que conviene esperar al recuento. Este informe se cerró antes de conocerse los resultados.",
+          "por_que_importa": "El resultado marcará la política de vivienda, fiscal y presupuestaria de los próximos años.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.irishtimes.com/business/2026/11/27/european-shares-log-strong-weekly-gains-as-markets-await-spanish-election/",
+              "medio": "The Irish Times",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            }
+          ],
+          "cifras": []
+        }
+      ]
+    },
+    "asia_china": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S48-asia_china-01",
+          "hilo_id": "nikkei-japon-2026",
+          "titulo": "El Nikkei recupera un 4 % y Japón mira a diciembre",
+          "texto": "El Nikkei 225 cerró el viernes en 58.711,11 puntos, un 4,03 % más en la semana, impulsado por las tecnológicas. La inflación subyacente de Tokio subió al 2,9 % en noviembre, la más alta en 16 meses, y refuerza la idea de que el Banco de Japón subirá tipos al 1,5 % el 18 de diciembre.",
+          "por_que_importa": "Japón es una gran fuente de ahorro mundial: sus subidas de tipos pueden mover dinero entre mercados.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://jen.jiji.com/business/markets/2026112700785/",
+              "medio": "Jiji Press",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            },
+            {
+              "url": "https://asia.nikkei.com/economy/core-inflation-in-tokyo-hits-16-month-high-bolsters-case-for-rate-hike",
+              "medio": "Nikkei Asia",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "58711.11",
+              "ref_datos": "nikkei225"
+            },
+            {
+              "valor": "4,03",
+              "ref_datos": null
+            },
+            {
+              "valor": "2,9",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S48-asia_china-02",
+          "hilo_id": "china-beneficios-2026",
+          "titulo": "Los beneficios industriales chinos suben un 20 %",
+          "texto": "Las empresas industriales chinas ganaron en octubre un 20,1 % más que hace un año, el mayor aumento desde mayo, según la oficina de estadística. Tiran la electrónica y los metales; caen los coches y los materiales de construcción.",
+          "por_que_importa": "Muestra una China a dos velocidades: la industria ligada a la IA crece y el consumo sigue flojo.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965949.html",
+              "medio": "Oficina Nacional de Estadística de China",
+              "nivel": 1,
+              "fecha": "2026-11-27",
+              "idioma": "zh"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "20,1",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "emergentes": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S48-emergentes-01",
+          "hilo_id": "emergentes-mercados-2026",
+          "titulo": "Las bolsas emergentes rebotan tras entrar en mercado bajista",
+          "texto": "Según Bloomberg, el índice MSCI de bolsas emergentes subió un 3,6 % en la semana, la mejor desde junio, tirado por las tecnológicas de Asia. El ETF de la lista de mercados cerró a 70,84 dólares, un 7,8 % más: cotiza en EE. UU. y compara con un cierre del día 20 que ya recogía más caídas, por eso sube más que el índice.",
+          "por_que_importa": "Muchos fondos globales tienen una parte en emergentes.",
+          "confianza": "una_fuente",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.swissinfo.ch/eng/emerging-market-stocks-snag-best-week-since-june-on-tech-rebound/92448208",
+              "medio": "Bloomberg (vía swissinfo)",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "70.84",
+              "ref_datos": "msci_em"
+            },
+            {
+              "valor": "3,6",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S48-emergentes-02",
+          "hilo_id": "brasil-elecciones-2026",
+          "titulo": "Brasil: un banquero al Ministerio de Hacienda dispara la bolsa",
+          "texto": "Lula nombró el día 26 a Luiz Carlos Trabuco, presidente del banco Bradesco, ministro de Hacienda desde enero. El Ibovespa subió ese día un 6,07 % y el dólar bajó a 5,744 reales.",
+          "por_que_importa": "El mercado lo lee como una señal de más disciplina con el gasto público.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.france24.com/en/live-news/20261127-brazil-s-lula-appoints-private-banker-as-finance-minister",
+              "medio": "France 24 (AFP)",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            },
+            {
+              "url": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-11/banker-luiz-carlos-trabuco-be-brazils-new-finance-minister",
+              "medio": "Agência Brasil",
+              "nivel": 1,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "6,07",
+              "ref_datos": null
+            },
+            {
+              "valor": "5,744",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "energia_materias_primas": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S48-energia_materias_primas-01",
+          "hilo_id": "petroleo-ormuz-2026",
+          "titulo": "El Brent en futuros sube un 3 %; el dato oficial, no",
+          "texto": "Los futuros del Brent cerraron el viernes en 95,44 dólares, en torno a un 3 % más en la semana y la primera subida semanal de noviembre, tras un ataque hutí a una refinería saudí. El Brent físico oficial marcó 91,80 dólares el martes 24, por debajo de los 92,94 del día 17: son instrumentos y fechas distintos. La OPEP+ se reúne hoy.",
+          "por_que_importa": "El petróleo se traslada a la gasolina y a la inflación española.",
+          "confianza": "una_fuente",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/11/27/brent-oil-wti-hormuz-middle-east.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-26",
+              "idioma": "en"
+            },
+            {
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+              "medio": "FRED (Fed de St. Louis)",
+              "nivel": 1,
+              "fecha": "2026-11-24",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "91.80",
+              "ref_datos": "brent"
+            },
+            {
+              "valor": "95,44",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S48-energia_materias_primas-02",
+          "hilo_id": "oro-2026",
+          "titulo": "El oro rebota desde mínimos de 15 meses",
+          "texto": "El oro al contado tocó el miércoles 3.426,35 dólares la onza, su nivel más bajo desde agosto de 2025, y rebotó después. El futuro de la lista de mercados cerró el viernes en 3.668,5 dólares: su primera subida semanal en tres semanas. Se asocia con compras de oportunidad y cierre de apuestas a la baja.",
+          "por_que_importa": "El oro es un refugio clásico; sus vaivenes reflejan el miedo del mercado y las expectativas de tipos.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.kitco.com/news/off-the-wire/2026-11-27/gold-pares-gains-fed-hike-risks-linger-eyes-first-weekly-rise-three",
+              "medio": "Kitco (Reuters)",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/27/gold-metals-silver-markets-federal-reserve.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-27",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "3668.5",
+              "ref_datos": "oro"
+            },
+            {
+              "valor": "3.426,35",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "tecnologia_ia": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S48-tecnologia_ia-01",
+          "hilo_id": "nvidia-liderazgo-2026",
+          "titulo": "Nvidia recupera a Jensen Huang y sube un 31 % en un día",
+          "texto": "El consejo de Nvidia devolvió el lunes 23 el cargo de consejero delegado a Jensen Huang, que había dimitido a mediados de mes. Crea además un comité de seguridad nacional y control de exportaciones. La acción subió un 31,5 % ese día, la mayor ganancia diaria de valor de su historia, aunque cedió el martes y el miércoles.",
+          "por_que_importa": "Nvidia pesa mucho en los índices mundiales: sus movimientos se notan en casi cualquier fondo de bolsa global.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+              "medio": "Nvidia (registro en la SEC)",
+              "nivel": 1,
+              "fecha": "2026-11-23",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.nbcnews.com/business/markets/stocks-rebound-ai-tech-selloff-nvidia-rcna610833",
+              "medio": "NBC News",
+              "nivel": 2,
+              "fecha": "2026-11-23",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "31,5",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S48-tecnologia_ia-02",
+          "hilo_id": "ia-financiacion-2026",
+          "titulo": "Anthropic vuelve por encima de su precio de salida",
+          "texto": "Tras caer el martes a 81,90 dólares, por debajo de los 83 de su salida a bolsa, la acción de Anthropic subió casi un 11 % el viernes. Este boletín se redacta con Claude, de Anthropic: lo contamos con los mismos criterios que cualquier otra empresa.",
+          "por_que_importa": "Es un termómetro de cuánto está dispuesto a pagar el mercado por las empresas de IA.",
+          "confianza": "una_fuente",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/investingclub/2026/11/25/anthropics-stock-has-been-a-clunker-post-ipo-why-that-matters-for-the-ai-trade.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-25",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "81,90",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "geopolitica_riesgos": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S48-geopolitica_riesgos-01",
+          "hilo_id": "iran-ormuz-2026",
+          "titulo": "Ormuz sigue cerrado y mueren dos italianos en Kuwait",
+          "texto": "Dos técnicos italianos murieron el día 26 en un ataque con drones contra una instalación en Kuwait; Italia culpa a Irán, que lo niega. EE. UU. inutilizó el 27 un barco que intentaba saltarse su bloqueo a los puertos iraníes, e Irán insiste en que el estrecho de Ormuz seguirá cerrado hasta que se acepten sus condiciones.",
+          "por_que_importa": "Por Ormuz pasa buena parte del petróleo mundial: cualquier tensión ahí se nota en la energía que pagamos.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.nbcnews.com/world/middle-east/two-italians-killed-attack-kuwait-site-iran-denies-involvement-rcna611491",
+              "medio": "NBC News",
+              "nivel": 2,
+              "fecha": "2026-11-26",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/26/two-italians-killed-after-iranian-drones-strike-facility-says-kuwait",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-11-26",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-28",
+              "idioma": "en"
+            }
+          ],
+          "cifras": []
+        },
+        {
+          "id": "2026-S48-geopolitica_riesgos-02",
+          "hilo_id": "aranceles-eeuu-2026",
+          "titulo": "EE. UU. propone nuevos aranceles a 14 socios, la UE incluida",
+          "texto": "La oficina comercial de EE. UU. propuso el día 25 aranceles por exceso de capacidad industrial: un 15 % para la UE (hasta un 20 % si no hay acuerdo) y un 20 % para China. No entrarían en vigor antes de 2027. Bruselas rechaza ser fuente de sobrecapacidad.",
+          "por_que_importa": "Los aranceles encarecen las exportaciones europeas, incluidas las españolas, a EE. UU.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+              "medio": "Oficina del Representante Comercial de EE. UU.",
+              "nivel": 1,
+              "fecha": "2026-11-25",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.aljazeera.com/economy/2026/11/25/world-reacts-to-trumps-new-tariffs-as-us-stocks-tumble",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-11-25",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-25",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "15",
+              "ref_datos": null
+            },
+            {
+              "valor": "20",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "concepto_semana": {
+    "id": "inflacion-subyacente",
+    "titulo": "Inflación subyacente",
+    "texto": "La inflación subyacente es la subida de precios sin contar los productos más volátiles, como la energía y los alimentos frescos. Es como mirar la temperatura media de un mes en vez de un día de ola de calor: dice mejor hacia dónde va la tendencia. Por eso los bancos centrales la vigilan tanto. Esta semana, en España bajó al 2,6 % mientras que en EE. UU. la del PCE subió al 3,3 %."
+  },
+  "perspectiva_largo_plazo": {
+    "estructural": [
+      "Los grandes bancos centrales han vuelto a subir tipos para frenar una inflación ligada a la energía: eso afecta a hipotecas y ahorro durante años.",
+      "La inversión en IA, cada vez más financiada con deuda, decidirá en años si los beneficios justifican los precios de la bolsa.",
+      "Los aranceles se están convirtiendo en una herramienta permanente del comercio de EE. UU."
+    ],
+    "ruido": [
+      "Los vaivenes diarios de Nvidia y de Anthropic.",
+      "Cada incidente aislado en Ormuz.",
+      "Las encuestas electorales de los días previos a votar."
+    ]
+  },
+  "fuentes_descartadas": [
+    {
+      "url": "https://ttfgas.online/",
+      "motivo": "otro"
+    },
+    {
+      "url": "https://journalarta.com/",
+      "motivo": "contradictoria"
+    },
+    {
+      "url": "https://newslantern.com/",
+      "motivo": "contradictoria"
+    },
+    {
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-today-nov-24-amd-plunges-9-as-337-million-share-resale-filing-adds-to-ai-sell-off/",
+      "motivo": "otro"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-11-17/sec-is-probing-nvidia-amid-jensen-huang-s-exit-wsj-reports",
+      "motivo": "antigua"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/11/05/france-budget-debt-strikes.html",
+      "motivo": "antigua"
+    },
+    {
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
+      "motivo": "paywall"
+    }
+  ],
+  "cambios_verificador": []
+}
