@@ -69,8 +69,9 @@ def test_renderizar_lo_esencial() -> None:
 
 
 def test_renderizar_mercados_con_variacion() -> None:
-    datos = {"sp500": {"valor": 7700.0}, "eur_usd": {"valor": 1.08}}
-    anterior = {"sp500": {"valor": 7000.0}}
+    # Viernes -> viernes en ambas fechas: no debe añadir fechas a la línea.
+    datos = {"sp500": {"valor": 7700.0, "fecha": "2026-11-27"}, "eur_usd": {"valor": 1.08}}
+    anterior = {"sp500": {"valor": 7000.0, "fecha": "2026-11-20"}}
 
     salida = render.renderizar_mercados(datos, anterior, MERCADOS_CFG)
 
@@ -79,6 +80,73 @@ def test_renderizar_mercados_con_variacion() -> None:
     assert "—" in salida  # eur_usd no tiene semana anterior en este test
     assert "sin dato" in salida  # "oro" no está en `datos`
     assert "|" not in salida  # lista, no tabla Markdown (sección 11)
+    assert "→" not in salida  # viernes -> viernes: caso normal, sin fechas
+
+
+def test_renderizar_mercados_sin_semana_anterior_no_muestra_fechas() -> None:
+    datos = {"sp500": {"valor": 7700.0, "fecha": "2026-11-27"}}
+
+    salida = render.renderizar_mercados(datos, None, MERCADOS_CFG)
+
+    assert "—" in salida
+    assert "→" not in salida
+
+
+def test_renderizar_mercados_martes_a_martes_mismo_mes_muestra_fechas() -> None:
+    # Caso del Brent: FRED llega desfasado pero dentro del mismo mes.
+    cfg = [{"id": "brent", "nombre": "Brent (físico)", "unidad": "USD/barril"}]
+    datos = {"brent": {"valor": 91.80, "fecha": "2026-10-20"}}
+    anterior = {"brent": {"valor": 93.0, "fecha": "2026-10-13"}}
+
+    salida = render.renderizar_mercados(datos, anterior, cfg)
+
+    assert "mar 13 → mar 20" in salida
+    assert "(" in salida and "%" in salida  # el porcentaje sigue delante
+
+
+def test_renderizar_mercados_jueves_a_viernes_muestra_fechas() -> None:
+    # Caso real S47/S48: la referencia era jueves 19 (FRED desfasado), el
+    # dato actual es viernes 27 — justo lo que esta función existe para
+    # mostrar.
+    cfg = [{"id": "sp500", "nombre": "S&P 500", "unidad": "puntos"}]
+    datos = {"sp500": {"valor": 7600.0, "fecha": "2026-11-27"}}
+    anterior = {"sp500": {"valor": 7200.0, "fecha": "2026-11-19"}}
+
+    salida = render.renderizar_mercados(datos, anterior, cfg)
+
+    assert "jue 19 → vie 27" in salida
+
+
+def test_renderizar_mercados_cambia_de_mes_añade_mes_a_las_dos_fechas() -> None:
+    cfg = [{"id": "brent", "nombre": "Brent (físico)", "unidad": "USD/barril"}]
+    datos = {"brent": {"valor": 91.80, "fecha": "2026-11-01"}}
+    anterior = {"brent": {"valor": 93.0, "fecha": "2026-10-29"}}
+
+    salida = render.renderizar_mercados(datos, anterior, cfg)
+
+    assert "jue 29 oct → dom 1 nov" in salida
+
+
+def test_renderizar_mercados_cambia_de_anio_añade_mes_y_anio() -> None:
+    cfg = [{"id": "brent", "nombre": "Brent (físico)", "unidad": "USD/barril"}]
+    datos = {"brent": {"valor": 91.80, "fecha": "2027-01-01"}}
+    anterior = {"brent": {"valor": 93.0, "fecha": "2026-12-30"}}
+
+    salida = render.renderizar_mercados(datos, anterior, cfg)
+
+    assert "mié 30 dic 2026 → vie 1 ene 2027" in salida
+
+
+def test_renderizar_mercados_el_span_de_color_envuelve_solo_el_porcentaje() -> None:
+    cfg = [{"id": "brent", "nombre": "Brent (físico)", "unidad": "USD/barril"}]
+    datos = {"brent": {"valor": 91.80, "fecha": "2026-10-20"}}
+    anterior = {"brent": {"valor": 93.0, "fecha": "2026-10-13"}}
+
+    salida = render.renderizar_mercados(datos, anterior, cfg)
+
+    linea = next(l for l in salida.splitlines() if "Brent" in l)
+    assert "mar 13 → mar 20" not in linea[: linea.index("</span>")]
+    assert linea.index("</span>") < linea.index("mar 13 → mar 20")
 
 
 def test_renderizar_macro_global_incluye_emoji_de_confianza() -> None:
