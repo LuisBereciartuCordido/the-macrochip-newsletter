@@ -149,7 +149,7 @@ def validar_informe(
 def _escribir_en_log(carpeta: Path, resultado: ResultadoValidacion) -> None:
     """Escribe el resultado de este intento en log.json, sin perder los anteriores.
 
-    TAREA_SEMANAL.md (sección 5) permite hasta 2 intentos de validate.py por
+    TAREA_SEMANAL.md (sección 7) permite hasta 2 intentos de validate.py por
     semana; sobrescribir "validacion" en cada intento perdía los hallazgos
     del primero. Ahora se acumulan en "validacion_intentos" (uno por
     ejecución) y "validacion" sigue siendo el más reciente, por
@@ -183,7 +183,7 @@ def main(argv: list[str] | None = None) -> int:
     esquema = json.loads(SCHEMA_PATH.read_text())
     palabras = yaml.safe_load((CONFIG_DIR / "validacion.yaml").read_text())
     _validar_forma_de_palabras(palabras)
-    modulos_cfg = yaml.safe_load((CONFIG_DIR / "modulos.yaml").read_text())
+    modulos_cfg = yaml.safe_load((CONFIG_DIR / "modulos.yaml").read_text())["modulos"]
     fuentes_cfg = yaml.safe_load((CONFIG_DIR / "fuentes.yaml").read_text())
     historial_semanas = _historial_de_semanas(DATA_DIR, args.semana)
 

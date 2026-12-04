@@ -2,24 +2,36 @@
 # (sección 5 de CLAUDE.md). El id debe coincidir exactamente con las claves
 # de "modulos" en schema/informe.schema.json y con MODULOS_IDS en
 # src/briefing/modelos.py.
-- id: eeuu
-  titulo: "EE. UU."
-  limite_palabras: 110
-- id: europa
-  titulo: "Europa"
-  limite_palabras: 110
-- id: asia_china
-  titulo: "Asia y China"
-  limite_palabras: 110
-- id: emergentes
-  titulo: "Emergentes"
-  limite_palabras: 110
-- id: energia_materias_primas
-  titulo: "Energía y materias primas"
-  limite_palabras: 110
-- id: tecnologia_ia
-  titulo: "Tecnología e IA"
-  limite_palabras: 110
-- id: geopolitica_riesgos
-  titulo: "Geopolítica y riesgos"
-  limite_palabras: 110
+#
+# margen_longitud: cuánto se puede pasar un módulo de su limite_palabras
+# antes de que scripts/longitud.py lo marque "RECORTAR" en vez de solo
+# "algo largo" (0.25 = un 25% por encima del límite). Vive aquí y no en
+# config/validacion.yaml porque solo tiene sentido junto al limite_palabras
+# de cada módulo al que se aplica — validacion.yaml son listas de palabras
+# prohibidas (secciones 10/12 de CLAUDE.md) recorridas por
+# validar_palabras_prohibidas asumiendo que cada valor es una lista; un
+# valor suelto como este ahí rompería ese check de bloqueo en producción.
+margen_longitud: 0.25
+
+modulos:
+  - id: eeuu
+    titulo: "EE. UU."
+    limite_palabras: 110
+  - id: europa
+    titulo: "Europa"
+    limite_palabras: 110
+  - id: asia_china
+    titulo: "Asia y China"
+    limite_palabras: 110
+  - id: emergentes
+    titulo: "Emergentes"
+    limite_palabras: 110
+  - id: energia_materias_primas
+    titulo: "Energía y materias primas"
+    limite_palabras: 110
+  - id: tecnologia_ia
+    titulo: "Tecnología e IA"
+    limite_palabras: 110
+  - id: geopolitica_riesgos
+    titulo: "Geopolítica y riesgos"
+    limite_palabras: 110

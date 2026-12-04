@@ -269,7 +269,7 @@ def test_main_informe_invalido_devuelve_1_y_registra_el_error(
 def test_main_dos_intentos_se_acumulan_en_el_log_sin_perder_el_primero(
     tmp_path: Path, monkeypatch
 ) -> None:
-    # TAREA_SEMANAL.md (sección 5) permite hasta 2 intentos de validate.py.
+    # TAREA_SEMANAL.md (sección 7) permite hasta 2 intentos de validate.py.
     # Antes, el segundo intento sobrescribía "validacion" y el primero se
     # perdía sin dejar rastro.
     monkeypatch.setattr(validate, "DATA_DIR", tmp_path)

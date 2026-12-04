@@ -50,7 +50,7 @@ def main(argv: list[str] | None = None) -> int:
     datos_mes_anterior = json.loads(ruta_mes_atras.read_text()) if ruta_mes_atras.exists() else None
 
     mercados_cfg = yaml.safe_load((CONFIG_DIR / "mercados.yaml").read_text())
-    modulos_cfg = yaml.safe_load((CONFIG_DIR / "modulos.yaml").read_text())
+    modulos_cfg = yaml.safe_load((CONFIG_DIR / "modulos.yaml").read_text())["modulos"]
     general_cfg = yaml.safe_load((CONFIG_DIR / "general.yaml").read_text())
 
     markdown = renderizar_informe(
