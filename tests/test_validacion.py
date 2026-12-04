@@ -452,6 +452,87 @@ def test_modulo_sin_novedades_no_se_cuenta() -> None:
     assert validacion.avisos_limite_palabras(informe, MODULOS_CFG) == []
 
 
+# --- contar_palabras_modulos / estado_longitud_modulos ------------------------
+
+
+def _informe_con_modulo_eeuu(n_palabras: int, *, sin_novedades: bool = False) -> dict:
+    informe = _informe_minimo_valido()
+    if sin_novedades:
+        informe["modulos"]["eeuu"] = {"sin_novedades": True, "noticias": []}
+        return informe
+    texto = " ".join(["palabra"] * n_palabras) if n_palabras else ""
+    informe["modulos"]["eeuu"] = {
+        "sin_novedades": False,
+        "noticias": [_noticia(titulo="", texto=texto, por_que_importa="")],
+    }
+    return informe
+
+
+def test_contar_palabras_modulos_suma_titulo_texto_y_por_que_importa() -> None:
+    informe = _informe_minimo_valido()
+    informe["modulos"]["eeuu"] = {
+        "sin_novedades": False,
+        "noticias": [_noticia(titulo="uno dos", texto="tres cuatro cinco", por_que_importa="seis")],
+    }
+    assert validacion.contar_palabras_modulos(informe)["eeuu"] == 6
+
+
+def test_contar_palabras_modulos_omite_sin_novedades() -> None:
+    informe = _informe_con_modulo_eeuu(0, sin_novedades=True)
+    assert "eeuu" not in validacion.contar_palabras_modulos(informe)
+
+
+MODULOS_CFG_LONGITUD = [{"id": "eeuu", "limite_palabras": 100}]
+MARGEN_LONGITUD = 0.25  # límite de recorte: 100 * 1.25 = 125
+
+
+def test_estado_ok_por_debajo_del_limite() -> None:
+    informe = _informe_con_modulo_eeuu(90)
+    estados = validacion.estado_longitud_modulos(informe, MODULOS_CFG_LONGITUD, MARGEN_LONGITUD)
+    assert estados["eeuu"] == {
+        "palabras": 90,
+        "limite": 100,
+        "margen": 0.25,
+        "estado": "OK",
+        "sobran": 0,
+    }
+
+
+def test_estado_ok_justo_en_el_limite() -> None:
+    # Justo en el límite: estar "en" el límite no es "pasarse" (CLAUDE.md,
+    # el mismo criterio que ya usaba avisos_limite_palabras).
+    informe = _informe_con_modulo_eeuu(100)
+    estados = validacion.estado_longitud_modulos(informe, MODULOS_CFG_LONGITUD, MARGEN_LONGITUD)
+    assert estados["eeuu"]["estado"] == "OK"
+
+
+def test_estado_algo_largo_por_encima_del_limite() -> None:
+    informe = _informe_con_modulo_eeuu(110)
+    estados = validacion.estado_longitud_modulos(informe, MODULOS_CFG_LONGITUD, MARGEN_LONGITUD)
+    assert estados["eeuu"]["estado"] == "algo largo"
+    assert estados["eeuu"]["sobran"] == 10
+
+
+def test_estado_algo_largo_justo_en_el_margen() -> None:
+    # Justo en límite × (1 + margen) = 125: todavía "algo largo", no RECORTAR.
+    informe = _informe_con_modulo_eeuu(125)
+    estados = validacion.estado_longitud_modulos(informe, MODULOS_CFG_LONGITUD, MARGEN_LONGITUD)
+    assert estados["eeuu"]["estado"] == "algo largo"
+
+
+def test_estado_recortar_por_encima_del_margen() -> None:
+    informe = _informe_con_modulo_eeuu(126)
+    estados = validacion.estado_longitud_modulos(informe, MODULOS_CFG_LONGITUD, MARGEN_LONGITUD)
+    assert estados["eeuu"]["estado"] == "RECORTAR"
+    assert estados["eeuu"]["sobran"] == 26
+
+
+def test_estado_longitud_omite_modulo_sin_novedades() -> None:
+    informe = _informe_con_modulo_eeuu(0, sin_novedades=True)
+    estados = validacion.estado_longitud_modulos(informe, MODULOS_CFG_LONGITUD, MARGEN_LONGITUD)
+    assert "eeuu" not in estados
+
+
 # --- avisos_concepto_semana_largo --------------------------------------------
 
 

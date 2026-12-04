@@ -326,10 +326,17 @@ def validar_palabras_prohibidas(
     return errores
 
 
-def avisos_limite_palabras(informe: dict, modulos_cfg: list[dict]) -> list[str]:
-    """Avisa si el texto de un módulo supera su límite de palabras."""
-    limites = {m["id"]: m["limite_palabras"] for m in modulos_cfg}
-    avisos = []
+def contar_palabras_modulos(informe: dict) -> dict[str, int]:
+    """Palabras (titulo + texto + por_que_importa) por módulo con novedades.
+
+    Única forma de contar, compartida: la reutilizan avisos_limite_palabras
+    (aviso de validate.py, no bloquea) y scripts/longitud.py (el paso de
+    ajuste editorial que corre antes de validate.py, TAREA_SEMANAL.md) para
+    que las dos vías midan exactamente lo mismo. Un módulo con
+    "sin_novedades": true no cuenta — no tiene noticias de las que sacar
+    texto.
+    """
+    conteo = {}
     for id_modulo in MODULOS_IDS:
         modulo = informe["modulos"][id_modulo]
         if modulo.get("sin_novedades"):
@@ -338,13 +345,56 @@ def avisos_limite_palabras(informe: dict, modulos_cfg: list[dict]) -> list[str]:
             " ".join([n["titulo"], n["texto"], n["por_que_importa"]])
             for n in modulo["noticias"]
         )
-        n_palabras = len(texto.split())
+        conteo[id_modulo] = len(texto.split())
+    return conteo
+
+
+def avisos_limite_palabras(informe: dict, modulos_cfg: list[dict]) -> list[str]:
+    """Avisa si el texto de un módulo supera su límite de palabras."""
+    limites = {m["id"]: m["limite_palabras"] for m in modulos_cfg}
+    avisos = []
+    for id_modulo, n_palabras in contar_palabras_modulos(informe).items():
         limite = limites.get(id_modulo)
         if limite and n_palabras > limite:
             avisos.append(
-                f"Módulo '{id_modulo}': {n_palabras} palabras, supera el límite de {limite}"
+                f"Módulo '{id_modulo}': {n_palabras} palabras, supera el límite de {limite} "
+                f"({n_palabras - limite} de más)"
             )
     return avisos
+
+
+def estado_longitud_modulos(
+    informe: dict, modulos_cfg: list[dict], margen: float
+) -> dict[str, dict]:
+    """Clasifica cada módulo con novedades en "OK" / "algo largo" / "RECORTAR".
+
+    Puramente informativo (scripts/longitud.py) — nunca bloquea nada, a
+    diferencia de avisos_limite_palabras. "algo largo" es pasarse del
+    límite pero quedarse dentro del margen tolerado; "RECORTAR" es
+    pasarse también del margen. Ambos umbrales son estrictos (">"), igual
+    que avisos_limite_palabras: estar justo en el límite, o justo en
+    límite × (1 + margen), todavía no cuenta como pasarse.
+    """
+    limites = {m["id"]: m["limite_palabras"] for m in modulos_cfg}
+    resultado = {}
+    for id_modulo, n_palabras in contar_palabras_modulos(informe).items():
+        limite = limites.get(id_modulo)
+        if limite is None:
+            continue
+        if n_palabras > limite * (1 + margen):
+            estado = "RECORTAR"
+        elif n_palabras > limite:
+            estado = "algo largo"
+        else:
+            estado = "OK"
+        resultado[id_modulo] = {
+            "palabras": n_palabras,
+            "limite": limite,
+            "margen": margen,
+            "estado": estado,
+            "sobran": max(0, n_palabras - limite),
+        }
+    return resultado
 
 
 def avisos_concepto_semana_largo(informe: dict, limite_palabras: int = 120) -> list[str]:

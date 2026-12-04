@@ -43,6 +43,8 @@ Antes de asignar un `hilo_id` nuevo, revisa los `hilo_id` usados en las últimas
 
 El orden de los módulos y su límite de palabras están en `config/modulos.yaml`. Si un módulo no tiene novedades relevantes, escribe su entrada con `"sin_novedades": true` y sin noticias — no rellenes para llegar al límite.
 
+El límite es un objetivo a cumplir al redactar, no una referencia que comprobar después. Mientras escribes cada módulo puedes ejecutar `python scripts/longitud.py --semana {semana} --archivo borrador` para ver si te has pasado. Si un módulo sale largo, recorta en este orden: primero detalles secundarios y cifras que no aporten nada nuevo a "Por qué importa"; nunca elimines una noticia entera solo por longitud — si hay demasiadas noticias relevantes para el límite, es señal de que alguna no era tan relevante como parecía, no de que haya que cortar al azar.
+
 ## Titular
 
 Al terminar todos los módulos, elige la noticia más remarcable del conjunto (de cualquier módulo, o de "Macro global" — no tiene por qué ser la primera de "Lo esencial") y escribe un `titular` con ella: una frase corta, tipo prensa, que dé ganas de abrir el email. Apunta su `noticia_id`.

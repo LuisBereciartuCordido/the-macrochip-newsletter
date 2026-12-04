@@ -8,7 +8,7 @@ CONFIG_DIR = Path(__file__).parent.parent / "config"
 
 
 def test_modulos_yaml_coincide_con_el_esquema() -> None:
-    modulos = yaml.safe_load((CONFIG_DIR / "modulos.yaml").read_text())
+    modulos = yaml.safe_load((CONFIG_DIR / "modulos.yaml").read_text())["modulos"]
 
     ids = [m["id"] for m in modulos]
     assert ids == list(MODULOS_IDS), (
@@ -18,6 +18,11 @@ def test_modulos_yaml_coincide_con_el_esquema() -> None:
     for modulo in modulos:
         assert modulo["titulo"]
         assert modulo["limite_palabras"] > 0
+
+
+def test_modulos_yaml_tiene_margen_longitud() -> None:
+    config = yaml.safe_load((CONFIG_DIR / "modulos.yaml").read_text())
+    assert 0 < config["margen_longitud"] < 1
 
 
 def test_fuentes_yaml_tiene_los_tres_niveles() -> None:
