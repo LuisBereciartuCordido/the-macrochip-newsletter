@@ -1,0 +1,66 @@
+{
+  "validacion_intentos": [
+    {
+      "errores": [],
+      "avisos": [
+        "Módulo 'asia_china': 114 palabras, supera el límite de 110 (4 de más)",
+        "Módulo 'emergentes': 126 palabras, supera el límite de 110 (16 de más)",
+        "Módulo 'energia_materias_primas': 131 palabras, supera el límite de 110 (21 de más)",
+        "Módulo 'tecnologia_ia': 125 palabras, supera el límite de 110 (15 de más)",
+        "[macro_global] 2026-S49-macro-02: 'CNBC' es el 67% de sus fuentes (umbral: 50%)",
+        "[eeuu] 2026-S49-eeuu-01: 'CNBC' es el 67% de sus fuentes (umbral: 50%)",
+        "[energia_materias_primas] 2026-S49-energia_materias_primas-01: 'CNBC' es el 67% de sus fuentes (umbral: 50%)",
+        "[tecnologia_ia] 2026-S49-tecnologia_ia-02: 'CNBC' es el 100% de sus fuentes (umbral: 50%)",
+        "[geopolitica_riesgos] 2026-S49-geopolitica_riesgos-01: 'Al Jazeera' es el 67% de sus fuentes (umbral: 50%)",
+        "kitco.com: dominio no catalogado en fuentes.yaml",
+        "28 cifra(s) sin ref_datos, no comprobadas contra datos.json",
+        "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.bls.gov/news.release/archives/empsit_12042026.htm devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/12/03/gold-holds-steady-as-focus-shifts-to-us-payrolls-report.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+        "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html devolvió HTTP 403 (posible bloqueo de bots o paywall)"
+      ]
+    }
+  ],
+  "validacion": {
+    "errores": [],
+    "avisos": [
+      "Módulo 'asia_china': 114 palabras, supera el límite de 110 (4 de más)",
+      "Módulo 'emergentes': 126 palabras, supera el límite de 110 (16 de más)",
+      "Módulo 'energia_materias_primas': 131 palabras, supera el límite de 110 (21 de más)",
+      "Módulo 'tecnologia_ia': 125 palabras, supera el límite de 110 (15 de más)",
+      "[macro_global] 2026-S49-macro-02: 'CNBC' es el 67% de sus fuentes (umbral: 50%)",
+      "[eeuu] 2026-S49-eeuu-01: 'CNBC' es el 67% de sus fuentes (umbral: 50%)",
+      "[energia_materias_primas] 2026-S49-energia_materias_primas-01: 'CNBC' es el 67% de sus fuentes (umbral: 50%)",
+      "[tecnologia_ia] 2026-S49-tecnologia_ia-02: 'CNBC' es el 100% de sus fuentes (umbral: 50%)",
+      "[geopolitica_riesgos] 2026-S49-geopolitica_riesgos-01: 'Al Jazeera' es el 67% de sus fuentes (umbral: 50%)",
+      "kitco.com: dominio no catalogado en fuentes.yaml",
+      "28 cifra(s) sin ref_datos, no comprobadas contra datos.json",
+      "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.bls.gov/news.release/archives/empsit_12042026.htm devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/12/03/gold-holds-steady-as-focus-shifts-to-us-payrolls-report.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html devolvió HTTP 403 (posible bloqueo de bots o paywall)",
+      "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html devolvió HTTP 403 (posible bloqueo de bots o paywall)"
+    ]
+  }
+}

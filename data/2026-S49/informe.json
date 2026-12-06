@@ -1,0 +1,640 @@
+{
+  "semana": "2026-S49",
+  "periodo": {
+    "inicio": "2026-11-30",
+    "fin": "2026-12-06"
+  },
+  "titular": {
+    "texto": "España gira a la derecha: PP y Vox suman mayoría",
+    "noticia_id": "2026-S49-europa-01"
+  },
+  "lo_esencial": [
+    "PP y Vox suman mayoría absoluta en España; Sánchez reconoce la derrota y deja el liderazgo del PSOE.",
+    "La inflación de la eurozona baja al 3,7 % en noviembre, pero el BCE sigue camino de subir tipos.",
+    "EE. UU. pierde 6.000 empleos en noviembre; la Fed decide el miércoles 9.",
+    "Japón e India endurecen su política: la India sube tipos al 6 % y Japón apunta a diciembre.",
+    "Las dudas sobre los ingresos de OpenAI y la comparecencia de Huang golpean a Nvidia."
+  ],
+  "macro_global": [
+    {
+      "id": "2026-S49-macro-01",
+      "hilo_id": "inflacion-eurozona-2026",
+      "titulo": "La inflación de la eurozona baja al 3,7 %",
+      "texto": "Los precios en la zona euro subieron un 3,7 % en noviembre respecto a hace un año, frente al 4,0 % de octubre, según el dato adelantado de Eurostat. La bajada viene sobre todo de la energía, cuya subida anual pasó del 21 % al 18,1 %. En España, la tasa quedó en el 4,1 %. Aun así, los mercados daban casi por hecha otra subida de tipos del BCE (el banco central de la zona euro) en diciembre, desde el 2,5 % actual.",
+      "por_que_importa": "Una inflación más baja da algo de aire al bolsillo, pero si el BCE sube tipos, se encarecerán las hipotecas variables y los préstamos.",
+      "confianza": "confirmado",
+      "relevancia_espana_ue": "alta",
+      "fuentes": [
+        {
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+          "medio": "Eurostat",
+          "nivel": 1,
+          "fecha": "2026-12-01",
+          "idioma": "en"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+          "medio": "CNBC",
+          "nivel": 2,
+          "fecha": "2026-12-01",
+          "idioma": "en"
+        }
+      ],
+      "cifras": [
+        {
+          "valor": "3,7",
+          "ref_datos": null
+        },
+        {
+          "valor": "4,0",
+          "ref_datos": null
+        },
+        {
+          "valor": "18,1",
+          "ref_datos": null
+        },
+        {
+          "valor": "4,1",
+          "ref_datos": null
+        },
+        {
+          "valor": "2,5",
+          "ref_datos": "bce_tipo_deposito"
+        }
+      ]
+    },
+    {
+      "id": "2026-S49-macro-02",
+      "hilo_id": "bancos-centrales-tipos-2026",
+      "titulo": "La Fed decide el miércoles con el dólar fuerte",
+      "texto": "La Fed (el banco central de EE. UU.) anuncia su decisión el miércoles 9, y los mercados dan por probable una subida de 0,25 puntos; el mal dato de empleo restó apuestas a un movimiento mayor. Esa expectativa pudo influir en la fortaleza del dólar: el BCE fijó el euro en 1,0801 dólares el viernes 4, frente a 1,0957 una semana antes.",
+      "por_que_importa": "Un euro más débil hace que lo que tengas invertido en dólares valga algo más en euros, pero encarece lo que Europa importa en dólares, como el petróleo.",
+      "confianza": "confirmado",
+      "relevancia_espana_ue": "alta",
+      "fuentes": [
+        {
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+          "medio": "CNBC",
+          "nivel": 2,
+          "fecha": "2026-12-04",
+          "idioma": "en"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html",
+          "medio": "CNBC",
+          "nivel": 2,
+          "fecha": "2026-12-03",
+          "idioma": "en"
+        },
+        {
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A",
+          "medio": "BCE",
+          "nivel": 1,
+          "fecha": "2026-12-04",
+          "idioma": "en"
+        }
+      ],
+      "cifras": [
+        {
+          "valor": "0,25",
+          "ref_datos": null
+        },
+        {
+          "valor": "1,0801",
+          "ref_datos": "eur_usd"
+        }
+      ]
+    }
+  ],
+  "modulos": {
+    "eeuu": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S49-eeuu-01",
+          "hilo_id": "empleo-eeuu-2026",
+          "titulo": "EE. UU. pierde 6.000 empleos en noviembre",
+          "texto": "Las empresas y el sector público de EE. UU. recortaron en conjunto 6.000 empleos en noviembre, cuando se esperaba crear unos 86.000. Octubre se revisó a la baja, de 165.000 a 144.000 empleos. La tasa de paro bajó al 4,0 %, en parte porque se redujo la población activa. El S&P 500 cerró el viernes 4 en 7.297 puntos, casi igual que una semana antes.",
+          "por_que_importa": "Un mercado laboral más débil puede frenar el consumo y complica la decisión de la Fed, que lucha contra una inflación alta.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+              "medio": "BLS",
+              "nivel": 1,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-05",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "6.000",
+              "ref_datos": null
+            },
+            {
+              "valor": "86.000",
+              "ref_datos": null
+            },
+            {
+              "valor": "144.000",
+              "ref_datos": null
+            },
+            {
+              "valor": "4,0",
+              "ref_datos": null
+            },
+            {
+              "valor": "7297",
+              "ref_datos": "sp500"
+            }
+          ]
+        }
+      ]
+    },
+    "europa": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S49-europa-01",
+          "hilo_id": "espana-elecciones-2026",
+          "titulo": "España gira a la derecha: PP y Vox suman mayoría",
+          "texto": "En las elecciones del domingo 29, el PP de Alberto Núñez Feijóo fue el más votado (132 o 134 escaños, según el recuento que se cite) y, con los 52 de Vox, supera la mayoría absoluta de 176. Pedro Sánchez reconoció la derrota y dejó el liderazgo del PSOE. La participación, del 79,5 %, fue la más alta desde 1982. Falta saber si Vox entrará en el Gobierno o lo apoyará desde fuera.",
+          "por_que_importa": "España funciona con presupuestos prorrogados desde 2023; Feijóo ha prometido presentar dos en 2027, y eso marcará impuestos y gasto.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-30",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-11-30",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "132",
+              "ref_datos": null
+            },
+            {
+              "valor": "134",
+              "ref_datos": null
+            },
+            {
+              "valor": "52",
+              "ref_datos": null
+            },
+            {
+              "valor": "79,5",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "asia_china": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S49-asia_china-01",
+          "hilo_id": "nikkei-japon-2026",
+          "titulo": "Japón apunta a subir tipos en diciembre",
+          "texto": "Kazuo Ueda, gobernador del Banco de Japón, dejó la puerta abierta el lunes 30 a subir tipos del 1,25 % al 1,5 % en su reunión del 17 y 18 de diciembre. El Nikkei cerró el viernes 4 en 59.944,73 puntos, un 2,1 % más en la semana.",
+          "por_que_importa": "El dinero japonés barato financia inversiones en todo el mundo; encarecerlo puede mover bolsas y divisas.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+              "medio": "Nikkei Asia",
+              "nivel": 2,
+              "fecha": "2026-11-30",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "1,25",
+              "ref_datos": null
+            },
+            {
+              "valor": "1,5",
+              "ref_datos": null
+            },
+            {
+              "valor": "59944.73",
+              "ref_datos": "nikkei225"
+            }
+          ]
+        },
+        {
+          "id": "2026-S49-asia_china-02",
+          "hilo_id": "china-pmi-2026",
+          "titulo": "Las fábricas chinas se contraen por segundo mes",
+          "texto": "El PMI oficial de la industria china (encuesta a empresas: menos de 50 indica contracción) marcó 49,4 en noviembre, tras 49,3 en octubre.",
+          "por_que_importa": "Una China floja resta compras a Europa y presiona las materias primas.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
+              "medio": "Oficina Nacional de Estadística de China",
+              "nivel": 1,
+              "fecha": "2026-11-30",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-30",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "49,4",
+              "ref_datos": null
+            },
+            {
+              "valor": "49,3",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "emergentes": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S49-emergentes-01",
+          "hilo_id": "india-tipos-2026",
+          "titulo": "India sube los tipos medio punto, al 6 %",
+          "texto": "El banco central indio subió el viernes 4 su tipo de referencia del 5,5 % al 6 %, el doble de lo esperado, con la inflación por encima de su límite del 6 %.",
+          "por_que_importa": "La inflación del petróleo obliga a subir tipos también en los emergentes, lo que puede frenar su crecimiento.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+              "medio": "Banco de la Reserva de la India",
+              "nivel": 1,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "5,5",
+              "ref_datos": null
+            },
+            {
+              "valor": "6",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S49-emergentes-02",
+          "hilo_id": "emergentes-mercados-2026",
+          "titulo": "Corea cae un 5 % el viernes por las dudas sobre la IA",
+          "texto": "La bolsa surcoreana perdió más de un 5 % el viernes 4 tras las noticias sobre OpenAI (ver Tecnología). Aun así, el ETF de emergentes IEMG cerró la semana en 72 dólares, un 1,6 % más.",
+          "por_que_importa": "Los fondos de emergentes pesan mucho en chips asiáticos y notan cada vaivén de la IA.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb",
+              "medio": "Bloomberg",
+              "nivel": 2,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "5",
+              "ref_datos": null
+            },
+            {
+              "valor": "72",
+              "ref_datos": "msci_em"
+            }
+          ]
+        }
+      ]
+    },
+    "energia_materias_primas": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S49-energia_materias_primas-01",
+          "hilo_id": "petroleo-ormuz-2026",
+          "titulo": "El petróleo, entre Ormuz y el récord de EE. UU.",
+          "texto": "El Brent en futuros subió un 4,8 % el martes 1 por los ataques en Ormuz, pero el jueves 3 cayó a 92,94 dólares, con EE. UU. produciendo más crudo que nunca. El Brent al contado (barril físico, dato oficial) marcó 98,28 dólares el día 1: son precios distintos.",
+          "por_que_importa": "El crudo llega a la gasolina, la calefacción y la inflación que vigila el BCE.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-01",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/03/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-03",
+              "idioma": "en"
+            },
+            {
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+              "medio": "FRED",
+              "nivel": 1,
+              "fecha": "2026-12-01",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "4,8",
+              "ref_datos": null
+            },
+            {
+              "valor": "92,94",
+              "ref_datos": null
+            },
+            {
+              "valor": "98.28",
+              "ref_datos": "brent"
+            }
+          ]
+        },
+        {
+          "id": "2026-S49-energia_materias_primas-02",
+          "hilo_id": "oro-2026",
+          "titulo": "El oro sube un 3,1 % en la semana",
+          "texto": "El oro (en futuros) cerró el viernes 4 en 3.783,30 dólares la onza, un 3,1 % más que una semana antes. El débil dato de empleo de EE. UU. pudo influir.",
+          "por_que_importa": "El oro no paga intereses, así que gana atractivo cuando se enfría la expectativa de tipos altos.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+              "medio": "Kitco",
+              "nivel": 2,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/03/gold-holds-steady-as-focus-shifts-to-us-payrolls-report.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-03",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "3783.30",
+              "ref_datos": "oro"
+            },
+            {
+              "valor": "3,1",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "tecnologia_ia": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S49-tecnologia_ia-01",
+          "hilo_id": "nvidia-liderazgo-2026",
+          "titulo": "Huang, ante el Senado por los chips en China",
+          "texto": "Jensen Huang, consejero delegado de Nvidia, reconoció el jueves 3 ante el Senado de EE. UU. que ordenadores con sus chips llegan a China de contrabando, aunque negó que Nvidia lo supiera. También admitió una relación con una directiva de Megaspeed, empresa de Singapur investigada.",
+          "por_que_importa": "Nvidia pesa mucho en los índices que replican muchos fondos.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.nbcnews.com/business/corporations/6-takeaways-senate-nvidia-jensen-huang-rcna612666",
+              "medio": "NBC News",
+              "nivel": 2,
+              "fecha": "2026-12-03",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-12-03",
+              "idioma": "en"
+            }
+          ],
+          "cifras": []
+        },
+        {
+          "id": "2026-S49-tecnologia_ia-02",
+          "hilo_id": "ia-financiacion-2026",
+          "titulo": "OpenAI va por detrás de sus ingresos previstos",
+          "texto": "Según el Wall Street Journal, OpenAI cerró noviembre con unos ingresos anualizados de 50.000 millones de dólares, casi un 20 % por debajo de su objetivo. El viernes 4, Nvidia cayó un 7,8 % y AMD, un 8 %.",
+          "por_que_importa": "Si la IA ingresa menos de lo prometido, cuesta más justificar su enorme inversión.",
+          "confianza": "una_fuente",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "50.000",
+              "ref_datos": null
+            },
+            {
+              "valor": "20",
+              "ref_datos": null
+            },
+            {
+              "valor": "7,8",
+              "ref_datos": null
+            },
+            {
+              "valor": "8",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "geopolitica_riesgos": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S49-geopolitica_riesgos-01",
+          "hilo_id": "iran-ormuz-2026",
+          "titulo": "Más petroleros alcanzados en Ormuz",
+          "texto": "Irán afirmó esta semana que varios petroleros chocaron con minas al cruzar el estrecho de Ormuz sin su permiso; el sábado 5 habló de cinco barcos en llamas. EE. UU. sostenía el domingo 29 que las rutas principales seguían libres de minas. Ninguna versión está verificada de forma independiente. Teherán insiste en que el estrecho seguirá cerrado hasta que se cumplan sus condiciones, entre ellas el levantamiento de sanciones.",
+          "por_que_importa": "Cada ataque en Ormuz puede encarecer el petróleo y, con él, la gasolina y la inflación en Europa.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-12-04",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-12-06",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-11-30",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "5",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "concepto_semana": {
+    "id": "tasa-de-paro",
+    "titulo": "Tasa de paro",
+    "texto": "La tasa de paro es el porcentaje de personas que buscan trabajo y no lo encuentran, sobre el total de quienes trabajan o lo buscan (la población activa). Por eso puede bajar aunque no se cree empleo: si algunos dejan de buscar, salen de la cuenta. Es lo que pasó en EE. UU. en noviembre: se perdieron 6.000 empleos y, aun así, el paro bajó al 4,0 %."
+  },
+  "perspectiva_largo_plazo": {
+    "estructural": [
+      "Los bancos centrales de medio mundo siguen subiendo tipos por una inflación ligada a la energía: eso pesa durante años en hipotecas y ahorro.",
+      "El cambio de Gobierno en España marcará los presupuestos, los impuestos y el gasto de los próximos años.",
+      "La IA tendrá que demostrar con ingresos reales que justifica la enorme inversión que se le dedica."
+    ],
+    "ruido": [
+      "La caída de un día de Nvidia o del Kospi.",
+      "Cada parte de guerra sobre un petrolero concreto en Ormuz.",
+      "Los movimientos del euro en una sola semana."
+    ]
+  },
+  "fuentes_descartadas": [
+    {
+      "url": "https://global.morningstar.com/en-gb/economy/eurozone-inflation-higher-than-expected-november-still-hovering-near-ecbs-target",
+      "motivo": "antigua"
+    },
+    {
+      "url": "https://www.americanbanker.com/articles/economy-adds-64-000-jobs-after-october-drop-unemployment-up",
+      "motivo": "antigua"
+    },
+    {
+      "url": "https://asia.nikkei.com/business/markets/taiwan-south-korea-japan-stock-markets-hit-hard-by-ai-sell-off",
+      "motivo": "antigua"
+    },
+    {
+      "url": "https://www.goodreturns.in/news/rbi-mpc-meeting-december-2026-governor-sanjay-malhotra-repo-rate-hike-to-6-inflation-gdp-growth-1551401.html",
+      "motivo": "contradictoria"
+    }
+  ],
+  "cambios_verificador": [
+    {
+      "noticia_id": "2026-S49-eeuu-01",
+      "cambio": "Matiza la causa de la bajada del paro.",
+      "motivo": "CNBC lo asocia a la contracción de la población activa (178.000 personas), no afirma que sea la única causa."
+    },
+    {
+      "noticia_id": "2026-S49-europa-01",
+      "cambio": "«aprobar» pasa a «presentar dos».",
+      "motivo": "CNBC dice que Feijóo prometió presentar dos presupuestos en 2027; aprobarlos depende del Congreso."
+    },
+    {
+      "noticia_id": "2026-S49-asia_china-01",
+      "cambio": "Rebaja «dio a entender que subirá» a «dejó la puerta abierta».",
+      "motivo": "Ueda habló de decisiones «apropiadas»; la subida es lo que espera el mercado, no un anuncio."
+    },
+    {
+      "noticia_id": "2026-S49-tecnologia_ia-01",
+      "cambio": "«exdirectiva» pasa a «directiva».",
+      "motivo": "NBC la describe como exdirectiva y Al Jazeera como alta directiva; se usa el término neutro."
+    },
+    {
+      "noticia_id": "2026-S49-geopolitica_riesgos-01",
+      "cambio": "Fecha la declaración del CENTCOM.",
+      "motivo": "CNBC la sitúa el 29 de noviembre; no hay declaración nueva de EE. UU. verificada sobre los incidentes de esta semana."
+    },
+    {
+      "noticia_id": "2026-S49-geopolitica_riesgos-01",
+      "cambio": "Corrige la condición citada.",
+      "motivo": "Al Jazeera (4 dic.) cita el alivio de sanciones y garantías de EE. UU. entre las condiciones de Rezaei, no el fin del bloqueo."
+    },
+    {
+      "noticia_id": "2026-S49-energia_materias_primas-02",
+      "cambio": "Aclara que la cifra es del futuro.",
+      "motivo": "El dato de datos.json es el futuro GC=F (3.783,30); Kitco cita el contado cerca de 3.793."
+    }
+  ]
+}
