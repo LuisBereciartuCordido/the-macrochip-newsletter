@@ -1,0 +1,720 @@
+{
+  "semana": "2026-S50",
+  "periodo": {
+    "inicio": "2026-12-07",
+    "fin": "2026-12-13"
+  },
+  "titular": {
+    "texto": "La Fed sube tipos y Wall Street cae un 3 %",
+    "noticia_id": "2026-S50-macro-01"
+  },
+  "lo_esencial": [
+    "La Fed sube tipos al 4 %-4,25 % y prevé dos subidas más en 2027; la inflación de EE. UU. sigue en el 3,7 %.",
+    "Wall Street cae un 3,2 % en la semana, con dudas sobre cómo se financia la IA.",
+    "El BCE se prepara para subir tipos el jueves 17 y el Banco de Japón, la semana que viene.",
+    "Eisenkot sustituye a Netanyahu en Israel y el Brent en futuros cae un 6 % el viernes.",
+    "Corea y Taiwán caen más de un 5 % el viernes por los chips."
+  ],
+  "macro_global": [
+    {
+      "id": "2026-S50-macro-01",
+      "hilo_id": "bancos-centrales-tipos-2026",
+      "titulo": "La Fed sube tipos y prevé dos subidas más",
+      "texto": "La Fed (el banco central de EE. UU.) subió el miércoles 9 sus tipos de interés 0,25 puntos, hasta la horquilla del 4 %-4,25 %, por unanimidad. Es la segunda subida del año, con Kevin Warsh al frente. La mediana de sus miembros apunta a al menos dos subidas más en 2027, pese a que Trump pedía bajadas. El euro apenas se movió: el BCE lo fijó en 1,082 dólares el viernes 11, frente a 1,0801 una semana antes.",
+      "por_que_importa": "Tipos más altos en EE. UU. encarecen el crédito en todo el mundo y suelen restar atractivo a la bolsa frente a los depósitos y los bonos.",
+      "confianza": "confirmado",
+      "relevancia_espana_ue": "alta",
+      "fuentes": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "medio": "Reserva Federal",
+          "nivel": 1,
+          "fecha": "2026-12-09",
+          "idioma": "en"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+          "medio": "CNBC",
+          "nivel": 2,
+          "fecha": "2026-12-09",
+          "idioma": "en"
+        },
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+          "medio": "Al Jazeera",
+          "nivel": 2,
+          "fecha": "2026-12-09",
+          "idioma": "en"
+        },
+        {
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A",
+          "medio": "BCE",
+          "nivel": 1,
+          "fecha": "2026-12-11",
+          "idioma": "en"
+        }
+      ],
+      "cifras": [
+        {
+          "valor": "0,25",
+          "ref_datos": null
+        },
+        {
+          "valor": "4",
+          "ref_datos": null
+        },
+        {
+          "valor": "4,25",
+          "ref_datos": null
+        },
+        {
+          "valor": "1,082",
+          "ref_datos": "eur_usd"
+        },
+        {
+          "valor": "1,0801",
+          "ref_datos": null
+        }
+      ]
+    },
+    {
+      "id": "2026-S50-macro-02",
+      "hilo_id": "inflacion-eeuu-2026",
+      "titulo": "La inflación de EE. UU. se queda en el 3,7 %",
+      "texto": "Los precios en EE. UU. bajaron un 0,1 % en noviembre respecto a octubre, sobre todo por la gasolina, pero la tasa anual siguió en el 3,7 %, según la oficina de estadística laboral (BLS). La inflación subyacente (sin energía ni alimentos, que es más estable) quedó en el 2,9 %. Ambas cifras coincidieron con lo previsto.",
+      "por_que_importa": "Una inflación casi el doble del objetivo del 2 % es la razón por la que la Fed sigue subiendo tipos, y eso afecta al dólar, a la bolsa y a los préstamos.",
+      "confianza": "confirmado",
+      "relevancia_espana_ue": "media",
+      "fuentes": [
+        {
+          "url": "https://www.bls.gov/news.release/cpi.htm",
+          "medio": "BLS",
+          "nivel": 1,
+          "fecha": "2026-12-10",
+          "idioma": "en"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "medio": "CNBC",
+          "nivel": 2,
+          "fecha": "2026-12-10",
+          "idioma": "en"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high",
+          "medio": "Al Jazeera",
+          "nivel": 2,
+          "fecha": "2026-12-10",
+          "idioma": "en"
+        }
+      ],
+      "cifras": [
+        {
+          "valor": "0,1",
+          "ref_datos": null
+        },
+        {
+          "valor": "3,7",
+          "ref_datos": null
+        },
+        {
+          "valor": "2,9",
+          "ref_datos": null
+        }
+      ]
+    }
+  ],
+  "modulos": {
+    "eeuu": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S50-eeuu-01",
+          "hilo_id": "bolsa-eeuu-2026",
+          "titulo": "Wall Street, segunda semana de caídas",
+          "texto": "El S&P 500 (las 500 mayores empresas de EE. UU.) cerró el viernes 11 en 7.066 puntos, un 3,2 % menos en la semana. El peor día fue el jueves 10 (-2,9 %), tras la subida de tipos y las dudas sobre la financiación de la IA.",
+          "por_que_importa": "Muchos fondos indexados y planes de pensiones siguen a este índice.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://fred.stlouisfed.org/series/SP500",
+              "medio": "FRED",
+              "nivel": 1,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-10",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "7066",
+              "ref_datos": "sp500"
+            },
+            {
+              "valor": "3,2",
+              "ref_datos": null
+            },
+            {
+              "valor": "2,9",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S50-eeuu-02",
+          "hilo_id": "presupuesto-eeuu-2026",
+          "titulo": "EE. UU. evita el cierre del Gobierno hasta marzo",
+          "texto": "El Congreso aprobó a última hora una prórroga del presupuesto, firmada por Trump: hay fondos hasta el 19 de marzo.",
+          "por_que_importa": "Un cierre retrasa datos oficiales y pagos; el riesgo vuelve en marzo.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-12-12",
+              "idioma": "en"
+            }
+          ],
+          "cifras": []
+        }
+      ]
+    },
+    "europa": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S50-europa-01",
+          "hilo_id": "bancos-centrales-tipos-2026",
+          "titulo": "El BCE apunta a su tercera subida del año",
+          "texto": "Philip Lane, economista jefe del BCE (el banco central de la zona euro), defendió el martes 8 que subir tipos en diciembre sería «proporcionado»: la energía se ha encarecido cerca de un 20 % en Europa. El tipo de depósito está en el 2,5 %; el BCE decide el jueves 17.",
+          "por_que_importa": "Una subida encarecería hipotecas variables y préstamos en España.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+              "medio": "BCE",
+              "nivel": 1,
+              "fecha": "2026-12-08",
+              "idioma": "en"
+            },
+            {
+              "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV",
+              "medio": "BCE",
+              "nivel": 1,
+              "fecha": "2026-12-13",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "20",
+              "ref_datos": null
+            },
+            {
+              "valor": "2,5",
+              "ref_datos": "bce_tipo_deposito"
+            }
+          ]
+        },
+        {
+          "id": "2026-S50-europa-02",
+          "hilo_id": "francia-deuda-2026",
+          "titulo": "La deuda francesa se calma, el presupuesto no",
+          "texto": "El interés del bono francés a 10 años bajó del 4,5 % por primera vez desde septiembre. El primer ministro, Lecornu, aprobó parte del presupuesto sin votación, lo que abre la puerta a mociones de censura.",
+          "por_que_importa": "Si la deuda francesa se tensiona, puede contagiar a la prima de riesgo española.",
+          "confianza": "una_fuente",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-09",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "4,5",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "asia_china": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S50-asia_china-01",
+          "hilo_id": "nikkei-japon-2026",
+          "titulo": "El Nikkei cae un 4 % y Japón apunta a subir tipos",
+          "texto": "El Nikkei 225 (la bolsa de Tokio) cerró el viernes 11 en 57.565 puntos, un 4,0 % menos en la semana. Según Nikkei Asia, el Banco de Japón subirá la semana que viene su tipo del 1,25 % al 1,5 %, el más alto desde 1995.",
+          "por_que_importa": "Tipos más altos en Japón pueden mover capitales en todo el mundo.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027",
+              "medio": "Nikkei Asia",
+              "nivel": 2,
+              "fecha": "2026-12-10",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "57564.61",
+              "ref_datos": "nikkei225"
+            },
+            {
+              "valor": "4,0",
+              "ref_datos": null
+            },
+            {
+              "valor": "1,25",
+              "ref_datos": null
+            },
+            {
+              "valor": "1,5",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S50-asia_china-02",
+          "hilo_id": "china-comercio-2026",
+          "titulo": "China exporta un 30 % más con precios casi planos",
+          "texto": "Las exportaciones chinas subieron un 30,2 % interanual en noviembre, con chips y coches. Los precios al consumo, solo un 0,6 %.",
+          "por_que_importa": "China vende mucho fuera con una demanda interna floja, y eso presiona a la industria europea.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261210_1966056.html",
+              "medio": "Oficina Nacional de Estadística de China",
+              "nivel": 1,
+              "fecha": "2026-12-10",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record",
+              "medio": "South China Morning Post",
+              "nivel": 2,
+              "fecha": "2026-12-08",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.scmp.com/economy/china-economy/article/3377051/falling-commodities-slow-chinas-factory-gate-inflation-consumer-prices-remain-subdued",
+              "medio": "South China Morning Post",
+              "nivel": 2,
+              "fecha": "2026-12-10",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "30,2",
+              "ref_datos": null
+            },
+            {
+              "valor": "0,6",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "emergentes": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S50-emergentes-01",
+          "hilo_id": "emergentes-mercados-2026",
+          "titulo": "Corea y Taiwán caen más de un 5 % el viernes",
+          "texto": "El Kospi coreano cayó un 5,4 % y el Taiex de Taiwán un 5,3 % el viernes 11, arrastrados por fabricantes de chips como SK Hynix (-8,1 %) y TSMC (-4,7 %). El fondo que replica las bolsas emergentes (IEMG) cerró la semana en 70,04 dólares, un 2,7 % menos.",
+          "por_que_importa": "Corea y Taiwán pesan mucho en los fondos de emergentes por sus chips: las dudas sobre la IA se notan ahí primero.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
+              "medio": "Bloomberg",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://finance.yahoo.com/quote/IEMG",
+              "medio": "Yahoo Finance",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "5,4",
+              "ref_datos": null
+            },
+            {
+              "valor": "5,3",
+              "ref_datos": null
+            },
+            {
+              "valor": "8,1",
+              "ref_datos": null
+            },
+            {
+              "valor": "4,7",
+              "ref_datos": null
+            },
+            {
+              "valor": "70,04",
+              "ref_datos": "msci_em"
+            },
+            {
+              "valor": "2,7",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "energia_materias_primas": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S50-energia_materias_primas-01",
+          "hilo_id": "petroleo-ormuz-2026",
+          "titulo": "El Brent en futuros cae un 6 % en un día",
+          "texto": "El Brent para febrero cayó un 6 % el viernes 11, hasta 84,77 dólares, por la esperanza de calma con Irán. El Brent al contado (barril físico, dato oficial) marcaba 101,36 dólares el martes 8, más que una semana antes: son precios y fechas distintos.",
+          "por_que_importa": "El crudo llega a la gasolina y a la inflación que vigila el BCE.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+              "medio": "FRED",
+              "nivel": 1,
+              "fecha": "2026-12-08",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "6",
+              "ref_datos": null
+            },
+            {
+              "valor": "84,77",
+              "ref_datos": null
+            },
+            {
+              "valor": "101.36",
+              "ref_datos": "brent"
+            }
+          ]
+        },
+        {
+          "id": "2026-S50-energia_materias_primas-02",
+          "hilo_id": "oro-2026",
+          "titulo": "El oro baja un 1 % tras la Fed",
+          "texto": "El oro en futuros cerró el viernes 11 en 3.743,70 dólares la onza, un 1,0 % menos en la semana; el oro al contado iba camino de perder un 1,7 %, tras la subida de tipos de la Fed.",
+          "por_que_importa": "El oro no paga intereses: pierde atractivo cuando suben los tipos.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://finance.yahoo.com/quote/GC=F",
+              "medio": "Yahoo Finance",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/11/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
+              "medio": "Kitco",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "3743.70",
+              "ref_datos": "oro"
+            },
+            {
+              "valor": "1,0",
+              "ref_datos": null
+            },
+            {
+              "valor": "1,7",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "tecnologia_ia": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S50-tecnologia_ia-01",
+          "hilo_id": "ia-financiacion-2026",
+          "titulo": "Se frena un gran centro de datos para Anthropic",
+          "texto": "Nscale, respaldada por Nvidia, pausó la construcción de un campus de centros de datos en Virginia Occidental que alquilaría Anthropic por hasta 44.600 millones de dólares: le falta financiación. Nvidia tocó el jueves 10 su mínimo del año.",
+          "por_que_importa": "La inversión en IA depende de crédito, cada vez más caro.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+              "medio": "Bloomberg",
+              "nivel": 2,
+              "fecha": "2026-12-09",
+              "idioma": "en"
+            },
+            {
+              "url": "https://cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-10",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "44.600",
+              "ref_datos": null
+            }
+          ]
+        },
+        {
+          "id": "2026-S50-tecnologia_ia-02",
+          "hilo_id": "broadcom-resultados-2026",
+          "titulo": "Broadcom, la excepción: chips de IA, +245 %",
+          "texto": "Broadcom vendió 22.300 millones de dólares en chips de IA en su trimestre, un 245 % más que hace un año; sus acciones iban camino de subir un 9 % en la semana.",
+          "por_que_importa": "Hay demanda real de IA, aunque no todas las empresas del sector la aprovechan igual.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "baja",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-09",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+              "medio": "Broadcom (SEC)",
+              "nivel": 1,
+              "fecha": "2026-12-09",
+              "idioma": "en"
+            }
+          ],
+          "cifras": [
+            {
+              "valor": "22.300",
+              "ref_datos": null
+            },
+            {
+              "valor": "245",
+              "ref_datos": null
+            },
+            {
+              "valor": "9",
+              "ref_datos": null
+            }
+          ]
+        }
+      ]
+    },
+    "geopolitica_riesgos": {
+      "sin_novedades": false,
+      "noticias": [
+        {
+          "id": "2026-S50-geopolitica_riesgos-01",
+          "hilo_id": "israel-gobierno-2026",
+          "titulo": "Eisenkot sustituye a Netanyahu en Israel",
+          "texto": "El Parlamento israelí aprobó el jueves 10 un Gobierno en minoría de Gadi Eisenkot, que no ve necesidad inmediata de reanudar los ataques contra Irán. El mismo día, la Cámara de Representantes de EE. UU. votó limitar esa guerra.",
+          "por_que_importa": "Menos tensión con Irán puede abaratar la energía en Europa.",
+          "confianza": "confirmado",
+          "relevancia_espana_ue": "media",
+          "fuentes": [
+            {
+              "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+              "medio": "Al Jazeera",
+              "nivel": 2,
+              "fecha": "2026-12-10",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-10",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331",
+              "medio": "NBC News",
+              "nivel": 2,
+              "fecha": "2026-12-10",
+              "idioma": "en"
+            },
+            {
+              "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            }
+          ],
+          "cifras": []
+        },
+        {
+          "id": "2026-S50-geopolitica_riesgos-02",
+          "hilo_id": "iran-ormuz-2026",
+          "titulo": "Irán, sin ingresos del petróleo por el bloqueo",
+          "texto": "El bloqueo naval de EE. UU. impide a Irán exportar crudo desde julio; Washington prevé que se quede sin ingresos petroleros a finales de diciembre.",
+          "por_que_importa": "Un Irán acorralado podría escalar en Ormuz, por donde pasa buena parte del petróleo mundial.",
+          "confianza": "una_fuente",
+          "relevancia_espana_ue": "alta",
+          "fuentes": [
+            {
+              "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+              "medio": "CNBC",
+              "nivel": 2,
+              "fecha": "2026-12-11",
+              "idioma": "en"
+            }
+          ],
+          "cifras": []
+        }
+      ]
+    }
+  },
+  "concepto_semana": {
+    "id": "inflacion-subyacente",
+    "titulo": "Inflación subyacente",
+    "texto": "La inflación subyacente mide cómo suben los precios quitando la energía y los alimentos frescos, que cambian mucho de un mes a otro. Sirve para ver la tendencia de fondo. En EE. UU., en noviembre, la general fue del 3,7 % y la subyacente del 2,9 %: la gasolina bajó, pero el resto de precios siguió subiendo. Los bancos centrales miran las dos."
+  },
+  "perspectiva_largo_plazo": {
+    "estructural": [
+      "Los grandes bancos centrales (Fed, BCE, Banco de Japón) siguen subiendo tipos por una inflación ligada a la energía: eso marca hipotecas y ahorro durante años.",
+      "La IA necesita enormes inversiones financiadas con deuda; con tipos más altos, esa financiación se vuelve más difícil y más cara.",
+      "El cambio de Gobierno en Israel y la presión del Congreso de EE. UU. podrían abrir una salida a la guerra con Irán, clave para el precio de la energía."
+    ],
+    "ruido": [
+      "La caída de un 6 % del petróleo en un solo día.",
+      "El vaivén diario de Nvidia o del Kospi.",
+      "Los movimientos del euro en una semana."
+    ]
+  },
+  "fuentes_descartadas": [
+    {
+      "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+      "motivo": "otro"
+    },
+    {
+      "url": "https://hdfcsky.com/news/dow-slides-1767-points-as-hawkish-fed-sticky-3-7percent-cpi-and-ai-funding-pause-trigger-second-worst-week-of-2026",
+      "motivo": "otro"
+    },
+    {
+      "url": "https://global.chinadaily.com.cn/a/202612/09/WS6b18e198e4b03ebf851a12d5.html",
+      "motivo": "otro"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "motivo": "antigua"
+    },
+    {
+      "url": "https://www.diaridetarragona.com/espana/277551/feijoo-ve-prioritario-formar-gobierno-vox-quiere-cerrar-acuerdo-23-diciembre_amp.html",
+      "motivo": "otro"
+    }
+  ],
+  "cambios_verificador": [
+    {
+      "noticia_id": "2026-S50-macro-01",
+      "cambio": "Eliminado que fuera la primera reunión de Warsh como presidente",
+      "motivo": "Solo aparecía en un resumen de búsqueda; no lo confirman la nota de la Fed ni CNBC"
+    },
+    {
+      "noticia_id": "2026-S50-tecnologia_ia-01",
+      "cambio": "«paró» → «pausó la construcción»; Nvidia «tocó» su mínimo del año en vez de «cerró» en él",
+      "motivo": "Nscale habla de una pausa temporal, y el mínimo de 124,50 dólares fue intradía (cerró en 125,57), según CNBC"
+    },
+    {
+      "noticia_id": "2026-S50-emergentes-01",
+      "cambio": "Eliminada la frase sobre las monedas de Chile y Sudáfrica",
+      "motivo": "Bloomberg devuelve 403 y no se pudo reabrir la fuente para comprobarlo"
+    },
+    {
+      "noticia_id": "2026-S50-energia_materias_primas-02",
+      "cambio": "Añadida la caída semanal del oro al contado (1,7 %) junto a la de futuros (1,0 %)",
+      "motivo": "CNBC cita el contado; distinguir ambos instrumentos evita que parezca una contradicción"
+    }
+  ]
+}
