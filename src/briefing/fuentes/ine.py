@@ -17,8 +17,11 @@ from briefing.modelos import Dato
 
 log = logging.getLogger(__name__)
 
-# IPC251856: "Nacional. Índice general. Variación anual."
-SERIE = "IPC251856"
+# IPC290750: "Nacional. Índice general. Variación anual." (tabla 76134,
+# la serie larga encadenada desde 1961 — sobrevive a los cambios de año
+# base, a diferencia de una serie fija como la antigua IPC251856, que el
+# INE dejó de actualizar en diciembre de 2025 al pasar a la base 2025).
+SERIE = "IPC290750"
 BASE_URL = f"https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/{SERIE}"
 TIMEOUT_SEGUNDOS = 20
 # "Fecha" llega como medianoche en hora de Madrid, no UTC: convertir con

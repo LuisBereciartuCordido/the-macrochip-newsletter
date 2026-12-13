@@ -1,6 +1,6 @@
 """Cliente de inflación de Eurostat: IPCA de la eurozona, variación interanual.
 
-Usa el dataset prc_hicp_manr de la API de difusión de Eurostat. Esta API
+Usa el dataset prc_hicp_minr de la API de difusión de Eurostat. Esta API
 devuelve XML por defecto (format=JSON es obligatorio), y aun pidiendo JSON
 el formato no es SDMX-JSON como el BCE, sino JSON-stat 2.0 — una forma
 distinta, verificada contra la API real antes de escribir el parser (ver
@@ -17,10 +17,12 @@ from briefing.modelos import Dato
 
 log = logging.getLogger(__name__)
 
-DATASET = "prc_hicp_manr"
-# M = mensual, RCH_A = tasa de variación interanual, CP00 = índice general
-# (todas las partidas), EA20 = zona euro de 20 países.
-KEY = "M.RCH_A.CP00.EA20"
+DATASET = "prc_hicp_minr"
+# M = mensual, RCH_A = tasa de variación interanual, TOTAL = índice general
+# (todas las partidas, nomenclatura ECOICOP v2), EA = eurozona de
+# composición variable (incluye siempre al último país en adoptar el
+# euro, sin tocar el código cuando entre uno más — ver CLAUDE.md, sección 6).
+KEY = "M.RCH_A.TOTAL.EA"
 BASE_URL = "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data"
 TIMEOUT_SEGUNDOS = 20
 

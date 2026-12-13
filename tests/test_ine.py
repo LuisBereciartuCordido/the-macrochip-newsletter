@@ -4,16 +4,16 @@ import responses
 from briefing.fuentes import ine
 from briefing.fuentes.ine import SinObservaciones
 
-URL = "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC251856"
+URL = "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC290750"
 
-# Fixture tomada de una respuesta real de la API (tres meses, Oct-Dic 2025).
+# Fixture tomada de una respuesta real de la API (tres meses, Sep-Nov 2026).
 FIXTURE = {
-    "COD": "IPC251856",
+    "COD": "IPC290750",
     "Nombre": "Nacional. Índice general. Variación anual. ",
     "Data": [
-        {"Fecha": 1759269600000, "FK_Periodo": 10, "Anyo": 2025, "Valor": 3.1},
-        {"Fecha": 1761951600000, "FK_Periodo": 11, "Anyo": 2025, "Valor": 3.0},
-        {"Fecha": 1764543600000, "FK_Periodo": 12, "Anyo": 2025, "Valor": 2.9},
+        {"Fecha": 1788213600000, "FK_Periodo": 9, "Anyo": 2026, "Valor": 4.9},
+        {"Fecha": 1790805600000, "FK_Periodo": 10, "Anyo": 2026, "Valor": 4.1},
+        {"Fecha": 1793487600000, "FK_Periodo": 11, "Anyo": 2026, "Valor": 4.3},
     ],
 }
 
@@ -24,10 +24,10 @@ def test_ipc_espana_toma_la_ultima_observacion() -> None:
 
     dato = ine.ipc_espana()
 
-    assert dato.valor == 2.9
+    assert dato.valor == 4.3
     assert dato.unidad == "% interanual"
     assert dato.fuente == "INE"
-    assert dato.fecha.startswith("2025-12")
+    assert dato.fecha.startswith("2026-11")
 
 
 @responses.activate
